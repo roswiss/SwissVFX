@@ -1,0 +1,7 @@
+{
+  "name": "swiss-vfx-editor-tests",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": { "test": "node tests/editor.mjs" },
+  "devDependencies": { "luau-web": "1.5.1" }
+}
